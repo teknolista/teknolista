@@ -11,7 +11,6 @@
 
 ![DevDir Banner](https://raw.githubusercontent.com/teknolista/teknolista/main/assets/devdir-banner.jpeg)
 
-<br>
 
 ## 👨‍💻&nbsp; Current Software Projects
 
