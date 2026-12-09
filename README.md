@@ -5,9 +5,9 @@
 <p align="justify">Welcome to my developer page on GitHub! My name is <b>Raul Bras</b> and I live in this surreal country we call <a href="https://en.wikipedia.org/wiki/Brazil"><b>Brasil</b></a>. I have a degree in information technology (computer science), and I work in the business intelligence segment as IT Business Analyst.</p>
 
 
-## 👽&nbsp; The [Area +55 🇧🇷](https://github.com/55area) Venture
+## 🇧🇷&nbsp; The [DevDir](https://github.com/devdirbr) Venture
 
-<p align="justify">I've started a long-term personal venture to gradually replace preinstalled Android apps with my own privacy-focused alternatives. I'm concerned that Big Tech companies are increasingly hungry for personal data, tracking everything they can with little regard for users' privacy. I'm developing independent, secure, and transparent apps, one at a time.</p>
+<p align="justify">I've started a long-term personal venture to create a public directory showcasing Brazilian software developers and making their professional profiles easier to discover. The goal is to connect talented developers with companies, recruiters, and opportunities by bringing together their skills, areas of expertise, portfolios and professional links in one accessible place. I believe Brazilian developers deserve greater visibility and a dedicated space where their talent can be discovered, recognized, and connected to opportunities in Brazil and around the world.</p>
 
 
 ## 👨‍💻&nbsp; Current Software Projects
@@ -20,9 +20,7 @@
 
 - **🍀 [ChuteGPT](https://github.com/teknolista/chutegpt) • Dia de Sorte**. A CLI application designed for analyzing data and statistics from the "Dia de Sorte" lottery, operated by Caixa Econômica Federal. Developed in Rust for any desktop environment.
 
-- **🏛️ [Softheca](https://github.com/teknolista/softheca) • Software Bibliotheca**. Free and open source catalog of services and business processes that can be implemented as software by AI agents — All-you-can-build (AYCB).
-
-- **🐝 [Yo-Fi](https://github.com/55area/yo-fi) • Online Chat Over Wi-Fi**. Android mobile application for sharing Wi-Fi access between individuals and businesses, and transferring messages.
+- **➗ [DevDir](https://github.com/devdirbr/devdir.com.br) • Brazilian Developers Directory**. Public directory showcasing Brazilian software developers, connecting talents with companies and recruiters — Bringing Brazilian developers into the spotlight.
 
 <br>
 
