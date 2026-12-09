@@ -9,6 +9,9 @@
 
 <p align="justify">I've started a long-term personal venture to create a public directory showcasing Brazilian software developers and making their professional profiles easier to discover. The goal is to connect talented developers with companies, recruiters, and opportunities by bringing together their skills, areas of expertise, portfolios and professional links in one accessible place. I believe Brazilian developers deserve greater visibility and a dedicated space where their talent can be discovered, recognized, and connected to opportunities in Brazil and around the world.</p>
 
+![DevDir Banner](https://raw.githubusercontent.com/teknolista/teknolista/main/assets/devdir-banner.jpeg)
+
+<br>
 
 ## 👨‍💻&nbsp; Current Software Projects
 
