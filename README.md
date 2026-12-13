@@ -26,7 +26,7 @@
 
 <br>
 
-<h4 align="right">:vulcan_salute:&nbsp; Code Long in Peace.</h4>
+<h4 align="right">:vulcan_salute:&nbsp; Code Long and Test.</h4>
 
 ---
 
